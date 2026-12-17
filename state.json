@@ -1,4 +1,5 @@
 {
   "raining": true,
-  "since": 1797512547
+  "since": 1797512547,
+  "fetch_failures": 1
 }
